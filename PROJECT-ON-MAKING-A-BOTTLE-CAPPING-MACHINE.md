@@ -26,13 +26,21 @@ Few are listed below:
 [3] Capping machines are used to secure caps onto bottles and drums. There are three basic types of equipment: manual, semi-automatic, and automatic.
 
  Cap types include:
+
 I) child-resistant closures.
+
 II) cork caps.
+
 III) crimp flutes.
+
 IV) press-on closures.
+
 V) screw caps.
+
 VI) tamper-proof seals.
+
 VII) tear-off caps.
+
 
 
 
