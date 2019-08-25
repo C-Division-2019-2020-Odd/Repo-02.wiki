@@ -38,22 +38,6 @@ Many DIY projects for bottle capping machine are available in below  webpages:
 
 [3] Capping machines are used to secure caps onto bottles and drums. There are three basic types of equipment: manual, semi-automatic, and automatic.
 
- Cap types include:
-
-I) child-resistant closures.
-
-II) cork caps.
-
-III) crimp flutes.
-
-IV) press-on closures.
-
-V) screw caps.
-
-VI) tamper-proof seals.
-
-VII) tear-off caps.
-
 | sl. no. | ELETRONIC PARTS USED | MECHANICAL PARTS USED | MECHANISM/WORKING PRINCIPLE IDENTIFIED | LINKS |
 | --|--|--|--|-- |
 | 1 | | | | 
