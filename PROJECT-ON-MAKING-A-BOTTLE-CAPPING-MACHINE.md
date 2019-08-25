@@ -40,7 +40,7 @@ Many DIY projects for bottle capping machine are available in below  webpages:
 
 **components required for the project-**
 
-       1.arduino mega 2560 + USB cable
+       1.Arduino mega 2560 + USB cable
 
        2.IR sensor Module
 
@@ -48,11 +48,11 @@ Many DIY projects for bottle capping machine are available in below  webpages:
 
        4.2 channel relay module
 
-       5. potentiometer 10k
+       5.Potentiometer 10k
 
        6.Breadboard 440 pts
 
-       7. Wire stripper
+       7.Wire stripper
 
        8.Single strand wire packet
 
