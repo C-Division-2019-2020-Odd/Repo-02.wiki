@@ -12,10 +12,15 @@ Few are listed below:
 
 **Some pictures of bottle capping machines**
 
-![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bcm.jpg)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/51kEIDvAv-L._SX425_.jpg)
+
 **fig:1**
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bcm.jpg)
+
+**fig:2**
 
 
 _citations_
 
-[1] https://www.indiamart.com/proddetail/bottle-capping-machine-19375754091.html
+[2] https://www.indiamart.com/proddetail/bottle-capping-machine-19375754091.html
