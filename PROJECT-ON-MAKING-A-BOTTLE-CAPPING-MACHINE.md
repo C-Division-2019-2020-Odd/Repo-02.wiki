@@ -40,6 +40,7 @@ Many DIY projects for bottle capping machine are available in below  webpages:
 
 **components required for the project-**
 
+  
        1.Arduino mega 2560 + USB cable
 
        2.IR sensor Module
@@ -72,10 +73,16 @@ Many DIY projects for bottle capping machine are available in below  webpages:
  
        16.Resistor box
 
-       
+ 
+      
 | sl. no. | ELETRONIC PARTS USED | MECHANICAL PARTS USED | MECHANISM/WORKING PRINCIPLE IDENTIFIED | LINKS |
 | --|--|--|--|-- |
-| 1 | | | | 
+| 1 | Arduino mega 2560 | 60 to 30 RPM DC geared motor |  | 
+| 2 | IR sensor module | Toy servo SG90 |
+| 3 | 2 channel relay module | stepper motor 28BYJ48 5 volts |
+| 4 | Bread board 440 pts | wire stripper |
+| 5 | Stepper motor driver module |
+| 6 | Potentiometer 10k |
 
 **COST ESTIMATION FOR THE PROJECT**
 
