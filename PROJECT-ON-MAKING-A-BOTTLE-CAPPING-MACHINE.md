@@ -45,22 +45,6 @@ VII) tear-off caps.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 _citations_
 
 [1]  https://www.google.com/search?q=bottle+capping+machine&tbm=isch&source=univ&sa=X&ved=2ahUKEwic6p7WtZ3kAhUS8HMBHVkGDYYQsAR6BAgHEAE&biw=1038&bih=722#imgrc=tRkF6VvxjFNmUM:
