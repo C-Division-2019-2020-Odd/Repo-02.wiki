@@ -1,14 +1,20 @@
 
 Hundreds of youtube videos exists showing the activity of bottle capping machine. 
 Hence there are so many existing solutions to this project. 
+
 Few are listed below: 
- ~  https://www.youtube.com/watch?v=ioWUzADdbD4
+
+ 1.  https://www.youtube.com/watch?v=ioWUzADdbD4
+ 2.  https://www.youtube.com/watch?v=-_MhycrJjY8
+ 3.  https://www.youtube.com/watch?v=I8K45oVpwvg
 
 
 
+**Some pictures of bottle capping machines**
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bcm.jpg)
 **fig:1**
+
 
 _citations_
 
