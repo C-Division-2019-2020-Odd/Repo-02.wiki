@@ -28,4 +28,6 @@ Few are listed below:
 
 _citations_
 
+[1]  https://www.google.com/search?q=bottle+capping+machine&tbm=isch&source=univ&sa=X&ved=2ahUKEwic6p7WtZ3kAhUS8HMBHVkGDYYQsAR6BAgHEAE&biw=1038&bih=722#imgrc=tRkF6VvxjFNmUM:
+
 [2] https://www.indiamart.com/proddetail/bottle-capping-machine-19375754091.html
