@@ -38,6 +38,41 @@ Many DIY projects for bottle capping machine are available in below  webpages:
 
 [3] Capping machines are used to secure caps onto bottles and drums. There are three basic types of equipment: manual, semi-automatic, and automatic.
 
+**components required for the project-**
+
+       1.arduino mega 2560 + USB cable
+
+       2.IR sensor Module
+
+       3.60 or 30 RPM DC geared motor
+
+       4.2 channel relay module
+
+       5. potentiometer 10k
+
+       6.Breadboard 440 pts
+
+       7. Wire stripper
+
+       8.Single strand wire packet
+
+       9.LED assorted color
+
+       10.Toy servo SG90
+
+       11.Stepper motor 28BYJ48
+
+       12.Stepper motor driver module ULN2003
+
+       13.Jumper wire male to female and female to female
+
+       14.12 Volt 2 amp adapter
+
+       15.7805 IC
+ 
+       16.Resistor box
+
+       
 | sl. no. | ELETRONIC PARTS USED | MECHANICAL PARTS USED | MECHANISM/WORKING PRINCIPLE IDENTIFIED | LINKS |
 | --|--|--|--|-- |
 | 1 | | | | 
