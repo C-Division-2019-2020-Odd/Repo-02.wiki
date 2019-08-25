@@ -12,18 +12,18 @@ Few are listed below:
 
 **Some pictures of bottle capping machines**
 
-**fig:1**
+**fig:[1]**
 
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/51kEIDvAv-L._SX425_.jpg)
 
 
-**fig:2**
+**fig:[2]**
 
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bcm.jpg)
 
-[2] _webpages related to bottle capping_
+ _webpages related to bottle capping_
  
 Many DIY projects for bottle capping machine are available in below  webpages:
 
