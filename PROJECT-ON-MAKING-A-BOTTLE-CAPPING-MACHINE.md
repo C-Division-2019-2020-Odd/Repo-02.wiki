@@ -24,6 +24,8 @@ Few are listed below:
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bcm.jpg)
 
 [2] _webpages related to bottle capping_
+ 
+Many DIY projects for bottle capping machine are available in below  webpages:
 
         I)   https://howtomechatronics.com/
 
