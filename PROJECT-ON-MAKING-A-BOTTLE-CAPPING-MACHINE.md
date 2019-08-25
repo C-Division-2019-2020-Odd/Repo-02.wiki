@@ -24,10 +24,14 @@ Few are listed below:
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bcm.jpg)
 
 [2] _webpages related to bottle capping_
-           https://howtomechatronics.com/
-           https://www.wikipedia.org/
-           https://www.youtube.com/
-           https://forum.arduino.cc/
+
+        I)   https://howtomechatronics.com/
+
+     II)   https://www.wikipedia.org/
+
+     III)     https://www.youtube.com/
+
+     IV)      https://forum.arduino.cc/
 
 
 [3] Capping machines are used to secure caps onto bottles and drums. There are three basic types of equipment: manual, semi-automatic, and automatic.
