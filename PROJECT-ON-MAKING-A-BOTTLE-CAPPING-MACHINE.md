@@ -27,13 +27,13 @@ Few are listed below:
  
 Many DIY projects for bottle capping machine are available in below  webpages:
 
-        I)   howtomechatronics.com
+     I)howtomechatronics.com
 
-     II)   www.wikipedia.org
+     II)www.wikipedia.org
 
-     III)     www.youtube.com
+     III)www.youtube.com
 
-     IV)      forum.arduino.cc
+     IV)forum.arduino.cc
 
 
 [3] Capping machines are used to secure caps onto bottles and drums. There are three basic types of equipment: manual, semi-automatic, and automatic.
