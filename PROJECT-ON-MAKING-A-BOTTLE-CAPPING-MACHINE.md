@@ -1,5 +1,8 @@
 
 Hundreds of youtube videos exists showing the activity of bottle capping machine. 
+Hence there are so many existing solutions to this project. 
+Few are listed below: 
+ ~  https://www.youtube.com/watch?v=ioWUzADdbD4
 
 
 
