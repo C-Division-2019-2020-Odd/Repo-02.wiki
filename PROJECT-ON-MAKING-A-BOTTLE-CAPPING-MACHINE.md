@@ -54,9 +54,9 @@ VI) tamper-proof seals.
 
 VII) tear-off caps.
 
-| sl. no. | COMPONENTS OF PARTS USED | MECHANISM/WORKING PRINCIPLE IDENTIFIED | LINKS |
-| --|--|--|-- |
-| 1 | ELECTRONICS | MECHANICAL | | | |
+| sl. no. | ELETRONIC PARTS USED | MECHANICAL PARTS USED | MECHANISM/WORKING PRINCIPLE IDENTIFIED | LINKS |
+| --|--|--|--|-- |
+| 1 | | | | 
 
 _citations_
 
