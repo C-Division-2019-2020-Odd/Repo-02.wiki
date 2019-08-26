@@ -105,7 +105,7 @@ Many DIY projects for bottle capping machine are available in below  webpages:
 | 15 |7805IC|150|
 | 16 |Resistor box|130|
 | 17 |plastic box|160|
-|    |Total cost|3900|
+|    |**Total cost**|3900|
 
 
 _citations_
