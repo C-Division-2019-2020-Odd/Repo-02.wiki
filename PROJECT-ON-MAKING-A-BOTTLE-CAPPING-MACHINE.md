@@ -88,13 +88,12 @@ Many DIY projects for bottle capping machine are available in below  webpages:
 
 | SL. NO. | COMPONENTS | ESTIMATED PRICE |
 | -|-|- |
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
- 
-
-
+| 1 |Aurdino Mega 2560+usb cable| 779|
+| 2|IR sensor|119|
+| 3 |60 Or 30 rpm dc generated motor|299|
+| 4 |2 channel Relay module |299|
+| 5 |Potentiometer 10k |275|
+| 6 |Breadboard 440 pts|125|
 _citations_
 
 [1]  https://www.google.com/search?q=bottle+capping+machine&tbm=isch&source=univ&sa=X&ved=2ahUKEwic6p7WtZ3kAhUS8HMBHVkGDYYQsAR6BAgHEAE&biw=1038&bih=722#imgrc=tRkF6VvxjFNmUM:
