@@ -75,9 +75,9 @@ Many DIY projects for bottle capping machine are available in below  webpages:
 
  
       
-| sl. no. | ELETRONIC PARTS USED | MECHANICAL PARTS USED | MECHANISM/WORKING PRINCIPLE IDENTIFIED | LINKS |
-| --|--|--|--|-- |
-| 1 | Arduino mega 2560 | 60 to 30 RPM DC geared motor |  | 
+| sl. no. | ELETRONIC PARTS USED | MECHANICAL PARTS USED |
+| --|--|-- |
+| 1 | Arduino mega 2560 | 60 to 30 RPM DC geared motor |  
 | 2 | IR sensor module | Toy servo SG90 |
 | 3 | 2 channel relay module | stepper motor 28BYJ48 5 volts |
 | 4 | Bread board 440 pts | wire stripper |
