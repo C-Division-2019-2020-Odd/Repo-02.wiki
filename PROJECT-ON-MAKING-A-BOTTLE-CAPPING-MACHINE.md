@@ -88,10 +88,10 @@ Many DIY projects for bottle capping machine are available in below  webpages:
 
 | SL. NO. | COMPONENTS | ESTIMATED PRICE |
 | -|-|- |
-| 1 |JNFU |890 |
+| 1 | | |
 | 2 | | |
 | 3 | | |
-| 4 | KUGN | 769 |
+| 4 | | |
  
 
 
