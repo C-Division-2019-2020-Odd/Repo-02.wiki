@@ -93,4 +93,3 @@ _citations_
 
 [2] https://www.indiamart.com/proddetail/bottle-capping-machine-19375754091.html
 
-[3] https://www.globalspec.com/learnmore/material_handling_packaging_equipment/packaging_labeling/capping_machines
