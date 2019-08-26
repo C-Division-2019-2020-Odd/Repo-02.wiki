@@ -94,6 +94,20 @@ Many DIY projects for bottle capping machine are available in below  webpages:
 | 4 |2 channel Relay module |299|
 | 5 |Potentiometer 10k |275|
 | 6 |Breadboard 440 pts|125|
+| 7 |Wire stripper|247|
+| 8 |Single strand wire packet|150|
+| 9 |LED assorted color|300|
+| 10 |Toy servo SG90|142|
+| 11 |Stepper motor 28BJ48 5Volts|200|
+| 12 |Stepper motor driver module ULN2003|260|
+| 13 |Jumper wire male to female and female to male|85|
+| 14 |12 volt 2 amp adapter|220|
+| 15 |7805IC|150|
+| 16 |Resistor box|130|
+| 17 |plastic box|160|
+|    |Total cost|3900|
+
+
 _citations_
 
 [1]  https://www.google.com/search?q=bottle+capping+machine&tbm=isch&source=univ&sa=X&ved=2ahUKEwic6p7WtZ3kAhUS8HMBHVkGDYYQsAR6BAgHEAE&biw=1038&bih=722#imgrc=tRkF6VvxjFNmUM:
