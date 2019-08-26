@@ -86,6 +86,13 @@ Many DIY projects for bottle capping machine are available in below  webpages:
 
 **COST ESTIMATION FOR THE PROJECT**
 
+| SL. NO. | COMPONENTS | ESTIMATED PRICE |
+| -|-|- |
+| 1 | | |
+| 2 | | |
+| 3 | | |
+ 
+
 
 _citations_
 
