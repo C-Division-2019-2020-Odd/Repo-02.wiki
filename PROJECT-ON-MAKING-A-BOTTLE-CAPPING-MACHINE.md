@@ -92,7 +92,7 @@ Many DIY projects for bottle capping machine are available in below  webpages:
 | 2|IR sensor|119|
 | 3 |60 Or 30 rpm dc generated motor|299|
 | 4 |2 channel Relay module |299|
-| 5 |Potentiometer 10k |275|
+| 5 |Potentiometer 10k |235|
 | 6 |Breadboard 440 pts|125|
 | 7 |Wire stripper|247|
 | 8 |Single strand wire packet|150|
