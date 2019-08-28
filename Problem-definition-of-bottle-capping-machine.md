@@ -15,7 +15,12 @@
    | --|--|-- |
    | 1|Machine should be automatic or not?|Identify client's objective |
    | 2|Machine should be portable or mounted?| |
-   | 3|What is the budget| |
-   | 4|What are the features to be excepted| |
-   | 5|
+   | 3|What is the budget?| |
+   | 4|What are the features to be excepted?| |
+   | 5|What is the shape of machine?| |
+   | 6|What is the size of the machine?| |
+   | 7|What is the volume of machine?|Identify constraints |
+   | 8|How many types of the bottle it can cap| |
+   | 9|Within 1 minute how many bottle to be capped| |
+   | 10|
 
