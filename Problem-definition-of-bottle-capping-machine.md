@@ -22,5 +22,14 @@
    | 7|What is the volume of machine?|Identify constraints |
    | 8|How many types of the bottle it can cap| |
    | 9|Within 1 minute how many bottle to be capped| |
-   | 10|
+   | 10| | |
+   | 11| | |
+   | 12| | |
+
+
+
+   **Following was the infomation obtained through basic research**
+
+   | sr no|Observation and from Lit.Survey|Requirements |
+
 
