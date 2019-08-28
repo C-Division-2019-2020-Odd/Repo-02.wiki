@@ -38,4 +38,30 @@
 
 
 
+   **1.1 Prepare list of design objects**
+   
+   a)Machine should be automatic 
+
+   b)Cost of machine
+
+   c)It must be safe and easy to handle
+ 
+
+  **1.2 Prioritize the identified design objectives**
+
+    
+   priority among various objectives is set through a technique called pair-wise comparison chart (PCC)
+
+
+  | Goals|Safety|cost|automatic|Total |
+  | --|--|--|--|-- |
+  |Safety|- |1|1|2 |
+  | cost|0|-|1|1 | 
+  | automatic|0|0|-|0 |
+
+
+
+
+
+
 
