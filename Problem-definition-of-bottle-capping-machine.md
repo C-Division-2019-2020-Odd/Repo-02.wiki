@@ -31,5 +31,11 @@
    **Following was the infomation obtained through basic research**
 
    | sr no|Observation and from Lit.Survey|Requirements |
+   | --|--|-- |
+   | 1|Based on the size of bottle that machine can cap|Machine should sense and cap minimum 1 litre Bisleri bottle |
+   | 2|Based on the cost of competing products in market|It should not be more than 4000/- |
+   | 3|Based on whether it is performed by all|It should be performed only by elders |
+
+
 
 
