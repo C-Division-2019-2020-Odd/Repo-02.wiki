@@ -77,9 +77,7 @@
 
 
 
-   **Revised Problem definition:"Design a device which would cost as less as possible and It should be automatic, fixed and must safe, easy to handle"
-
-
+   **Revised Problem definition:"Design a device which would cost as less as possible and It should be automatic, fixed and must safe, easy to handle**
 
 
 
