@@ -64,6 +64,20 @@
  **Design a device or machine which cost as less as possible. and it should be automatic fixed and must safe,easy to handle**
 
 
+**1.3 Identify constraints**
+
+ 
+   1) Volume of  machine
+
+
+   2) No of bottles capped per minute
+
+
+   3) How many types of bottle it can cap
+
+
+
+
 
 
 
