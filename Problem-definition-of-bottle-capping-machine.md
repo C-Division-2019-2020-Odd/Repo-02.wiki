@@ -82,6 +82,18 @@
 
 
 
+**1.3 Establish function**
+
+
+ 1)Store the soft drinks in the plastic bottle by capping
+
+ 2)Sense the half ltr or 1 ltr bottles
+
+
+
+
+
+
 
 
 
