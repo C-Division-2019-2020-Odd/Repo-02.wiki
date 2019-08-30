@@ -77,7 +77,7 @@
 
 
 
-   **Revised Problem definition:"Design a device which would cost as less as possible and It should be automatic, fixed and must safe, easy to handle**
+   **Revised Problem definition:"Design a device which would cost as less as possible and It should be fully automatic, fixed on the table and must safe, easy to handle.This machine should not more than 4000 and it is able to cap atleast 2 bottles per minute.Bottle volume should be half ltr or 1 ltr and machine volume as small as possible.**
 
 
 
