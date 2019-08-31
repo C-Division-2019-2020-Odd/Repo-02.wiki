@@ -61,23 +61,26 @@
 
 
 
- **Design a device or machine which cost as less as possible. and it should be automatic fixed and must safe,easy to handle**
+ **Design a device or machine which cost as less as possible and it should be automatic. It need not be portable and must safe, easy to handle.**
 
 
 **1.3 Identify constraints**
 
  
-   1) Volume of  machine
+   1) Volume of  machine.
 
 
-   2) No of bottles capped per minute
+   2) No of bottles capped per minute.
 
 
-   3) How many types of bottle it can cap
+   3) Quantity of water to be filled per bottle.
+    
+
+   4) 
 
 
 
-   **Revised Problem definition:"Design a device which would cost as less as possible and It should be fully automatic, fixed on the table and must safe, easy to handle".This machine should not more than 4000 and it is able to cap atleast 2 bottles per minute.Bottle volume should be half ltr or 1 ltr and machine volume is as small as possible.**
+   **Revised Problem definition:  Design a device which would cost as less as possible and it should be fully automatic, fixed on the table and must be safe, easy to handle. This machine should not cost more than 4000 and it should  able to cap atleast 2 bottles per minute. Bottle volume should be half ltr or 1 ltr and machine volume should be as less as possible.**
 
 
 
