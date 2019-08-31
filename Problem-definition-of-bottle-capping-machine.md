@@ -33,12 +33,12 @@
    | sr no|Observation and from Lit.Survey|Requirements |
    | --|--|-- |
    | 1|Based on the size of bottle that machine can cap|Machine should sense and cap minimum 1 litre Bisleri bottle |
-   | 2|Based on the cost of competing products in market|It should not be more than 4000/- |
+   | 2|Based on the cost of products|It should not be more than rs.4000/- |
    | 3|Based on whether it is performed by all|It should be performed only by elders |
 
 
 
-   **1.1 Prepare list of design objects**
+   **1.1 Prepare list of design objectives**
    
    a)Machine should be automatic 
 
@@ -61,7 +61,7 @@
 
 
 
- **Design a device or machine which cost as less as possible and it should be automatic. It need not be portable and must safe, easy to handle.**
+ **Design a device or machine which is safe and easy to handle. The cost should be as less as possible, should not exceed rs.4000/- and it should be automatic.**
 
 
 **1.3 Identify constraints**
@@ -80,7 +80,7 @@
 
 
 
-   **Revised Problem definition:  Design a device which would cost as less as possible and it should be fully automatic, fixed on the table and must be safe, easy to handle. This machine should not cost more than 4000 and it should  able to cap atleast 2 bottles per minute. Bottle volume should be half ltr or 1 ltr and machine volume should be as less as possible.**
+   **Revised Problem definition:  Design an automatic machine which is safe and easy to handle. The cost should not exceed rs.4000/- and the volume of the machine should be as less as possible. It should cap 2 bottles per minute and the quantity of water should be minimum 1 litre per bottle.**
 
 
 
