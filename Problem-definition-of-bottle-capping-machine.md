@@ -42,7 +42,7 @@
    
    a)Machine should be automatic 
 
-   b)Cost of machine
+   b)It should be mounted on a table.
 
    c)It must be safe and easy to handle
  
@@ -53,15 +53,15 @@
    priority among various objectives is set through a technique called pair-wise comparison chart (PCC)
 
 
-  | Goals|Safety|cost|automatic|Total |
+  | Goals|Safety|mounted|automatic|Total |
   | --|--|--|--|-- |
   |Safety|- |1|1|2 |
-  | cost|0|-|1|1 | 
-  | automatic|0|0|-|0 |
+  | mounted|0|-|o|0| 
+  | automatic|0|1|-|1|
 
 
 
- **Design a device or machine which is safe and easy to handle. The cost should be as less as possible, should not exceed rs.4000/- and it should be automatic.**
+ **Design a device or machine which is safe and easy to handle. The machine should be automatic and also mounted on a table i.e need not be portable.**
 
 
 **1.3 Identify constraints**
@@ -76,8 +76,10 @@
    3) Quantity of water to be filled per bottle.
     
 
-   4) 
+   4) Cost of machine.
 
+
+   5)
 
 
    **Revised Problem definition:  Design an automatic machine which is safe and easy to handle. The cost should not exceed rs.4000/- and the volume of the machine should be as less as possible. It should cap 2 bottles per minute and the quantity of water should be minimum 1 litre per bottle.**
