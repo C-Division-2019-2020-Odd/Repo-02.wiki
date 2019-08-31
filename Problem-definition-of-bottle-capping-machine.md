@@ -40,11 +40,11 @@
 
    **1.1 Prepare list of design objectives**
    
-   a)Machine should be automatic 
+   a) Machine should be automatic.
 
-   b)It should be mounted on a table.
+   b) It should be mounted on a table.
 
-   c)It must be safe and easy to handle
+   c) It must be safe and easy to handle.
  
 
   **1.2 Prioritize the identified design objectives**
@@ -82,7 +82,7 @@
    5)
 
 
-   **Revised Problem definition:  Design an automatic machine which is safe and easy to handle. The cost should not exceed rs.4000/- and the volume of the machine should be as less as possible. It should cap 2 bottles per minute and the quantity of water should be minimum 1 litre per bottle.**
+   **Revised Problem definition:  Design an automatic machine which is safe and easy to handle. The volume of the machine should be as less as possible. It should cap 2 bottles per minute and the quantity of water should be minimum 1 litre per bottle. The cost of the machine should not exceed rs.4000/-.**
 
 
 
