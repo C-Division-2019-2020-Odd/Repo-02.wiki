@@ -73,7 +73,7 @@
    2) No of bottles capped per minute.
 
 
-   3) Quantity of water to be filled per bottle.
+   3) Size of bottle.
     
 
    4) Cost of machine.
@@ -85,7 +85,7 @@
    6) For how many hours should the machine work?
 
 
-   **Revised Problem definition:  Design an automatic machine which is safe and easy to handle. The volume of the machine should be as less as possible. It should cap 2  bottles per minute and the quantity of water should be minimum 1 litre per bottle. The cost of the machine should not exceed rs.4000/-. User of age 16 and above can be able to operate the machine.**
+   **Revised Problem definition:  Design an automatic machine which is safe and easy to handle. The volume of the machine should be as less as possible. It should cap 2  bottles per minute and the size of the bottle should be1 litre. The cost of the machine should not exceed rs.4000/-. User of age 16 and above can be able to operate the machine.**
 
 
 
@@ -93,14 +93,15 @@
 **1.3 Establish function**
 
 
- 1)Store the soft drinks in the plastic bottle by capping
+ 1)Sense the bottle when placed.
 
- 2)Sense the 1 ltr bottle when it gets filled.
+ 2)Place the cap automatically.
+
+ 3)
 
 
-
-**Revised problem definition: "Design an automatic machine which is safe and easy to handle.The volume of the machine should be as less as possible. It should cap 2 bottles per minute and the quantity of water should be minimum 1 litre per
-bottle.The cost of the should not exceed rs.4000/-".Machine should be able to sense the bottles of 1 litre and store the soft drinks by capping at end of the process and it should be indicate that the process is completed.**
+**Revised problem definition: Design an automatic machine which is safe and easy to handle.The volume of the machine should be as less as possible. It should cap 2 bottles per minute and the quantity of water should be minimum 1 litre per
+bottle.The cost of the should not exceed rs.4000/-.Machine should be able to sense the bottle when placed under the machine and the cap should be placed automatically.**
 
 
 
