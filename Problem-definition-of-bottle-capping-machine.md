@@ -88,7 +88,7 @@
    7) Weight of the machine.
 
   
-   **Revised Problem definition:  Design an automatic machine which is safe and easy to handle. The volume of the machine should be as less as possible. It should cap 2  bottles per minute and the size of the bottle should be1 litre. The cost of the machine should not exceed rs.4000/-. User of age 16 and above can be able to operate the machine.**
+   **Revised Problem definition:  Design an automatic machine which is safe and easy to handle. The volume of the machine should be as less as possible. It should cap 2  bottles per minute and the size of the bottle should be of 1/2 litre. The cost of the machine should not exceed rs.4000/-. User of age 16 and above can be able to operate the machine.**
 
 
 
