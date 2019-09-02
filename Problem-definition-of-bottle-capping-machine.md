@@ -100,7 +100,7 @@
  3)Indicate when the capping is over.
 
 
-**Revised problem definition: Design an automatic machine which is safe and easy to handle.The volume of the machine should be as less as possible. It should cap 2 bottles per minute and the quantity of water should be minimum 1 litre per
+**Revised problem definition: Design an automatic machine which is safe and easy to handle.The volume of the machine should be of 33cm x 23cm x30cm. It should cap 2 bottles per minute and the quantity of water should be minimum 500 ml per
 bottle.The cost of the should not exceed rs.4000/-.Machine should be able to sense the bottle when placed under the machine and the cap should be placed automatically. Lastly, it should indicate when the capping process is over.**
 
 
