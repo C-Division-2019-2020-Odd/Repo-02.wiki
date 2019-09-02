@@ -32,7 +32,7 @@
 
    | sr no|Observation and from Lit.Survey|Requirements |
    | --|--|-- |
-   | 1|Based on the size of bottle that machine can cap|Machine should sense and cap minimum 1 litre Bisleri bottle |
+   | 1|Based on the size of bottle that machine can cap|Machine should sense and cap minimum 1/2 litre Bisleri bottle |
    | 2|Based on the cost of products|It should not be more than rs.4000/- |
    | 3|Based on whether it is performed by all|It should be performed only by elders |
 
