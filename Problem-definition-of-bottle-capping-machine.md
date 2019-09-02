@@ -13,17 +13,17 @@
 
    | sl no|Questions such as|This question helps to designer to |
    | --|--|-- |
-   | 1|Machine should be automatic or not?|Identify client's objective |
-   | 2|Machine should be portable or mounted?| |
-   | 3|What is the budget?| |
+   | 1|Machine should be automatic or not?|Identify objective |
+   | 2|Machine should be portable or mounted?| Identify objective |
+   | 3|What is the budget?|Identify constraint |
    | 4|What are the features to be excepted?| |
-   | 5|What is the shape of machine?| |
-   | 6|What is the size of the machine?| |
+   | 5|What is the shape of machine?| Identify objective |
+   | 6|What is the size of the machine?| Identify constraints |
    | 7|What is the volume of machine?|Identify constraints |
-   | 8|How many types of the bottle it can cap| |
-   | 9|Within 1 minute how many bottle to be capped| |
-   | 10| | |
-   | 11| | |
+   | 8|How many types of the bottle it can cap?| Identify constraints |
+   | 9|How many bottles to be capped in 1 minute?| Identify constraints |
+   | 10|Which age group should be able to use the machine? | Identify constraints|
+   | 11|For how many hrs should the machine work? | Identify contraints |
    | 12| | |
 
 
@@ -79,10 +79,13 @@
    4) Cost of machine.
 
 
-   5)
+   5) Age limit of the user.
+
+   
+   6) For how many hours should the machine work?
 
 
-   **Revised Problem definition:  Design an automatic machine which is safe and easy to handle. The volume of the machine should be as less as possible. It should cap 2 bottles per minute and the quantity of water should be minimum 1 litre per bottle. The cost of the machine should not exceed rs.4000/-.**
+   **Revised Problem definition:  Design an automatic machine which is safe and easy to handle. The volume of the machine should be as less as possible. It should cap 2  bottles per minute and the quantity of water should be minimum 1 litre per bottle. The cost of the machine should not exceed rs.4000/-. User of age 15 and above can be **
 
 
 
@@ -92,7 +95,7 @@
 
  1)Store the soft drinks in the plastic bottle by capping
 
- 2)Sense the half ltr or 1 ltr bottles
+ 2)Sense the 1 ltr bottle when it gets filled.
 
 
 
