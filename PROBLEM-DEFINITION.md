@@ -76,7 +76,7 @@
   | 5 | No. of caps to be placed in the machine |6|
   | 6 | No. of bottles to be placed in the machine |6 |
   | 7 | Size of the cap to be used |27 mm|
-  | 8 | Voltage of the motor to be used |  |
+  | 8 | Voltage of the motor to be used | 100 V - 220 V  |
   | 9 | | |
 
 
