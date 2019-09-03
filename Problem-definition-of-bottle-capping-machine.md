@@ -11,7 +11,7 @@
 
 
 
-   | sl no|Questions such as||This question helps to designer to |
+   | sl no|Questions such as| ANSWERS |This question helps to designer to |
    | --|--|--|-- |
    | 1|Machine should be automatic or not?||Identify objective |
    | 2|Machine should be portable or mounted?|| Identify objective |
