@@ -22,7 +22,7 @@
    | 7|What is the volume of machine?|as less as possible|Identify objective|
    | 8|type of the bottle it can cap?|bisleri water bottle| Identify constraints |
    | 9|How many bottles to be capped in 1 minute?| 2 bottles per min| Identify constraints |
-   | 10|For how many hrs should the machine work? | Incessantly 8 hrs| Identify contraints |
+   | 10|For how many hrs should the machine work? | Incessantly for 8 hrs| Identify contraints |
    | 11| | | |
 
 
@@ -67,20 +67,19 @@
 
 **1.3 Identify constraints**
 
+  | Sl NO. | CONSTRAINTS | ANSWERS |
+  | --|--|-- |
+  | 1 | No of bottles capped per minute. | 2 Bottles |
+  | 2| Size of bottle. | 1/2 litre | 
+  | 3 | Cost of machine. | Should not exceed rs.4000/-|
+  | 4 | For how many hours should the machine work? | incessantly for 8 hrs |
+  | 5 | | |
+  | 6 | | |
+  | 7 | | |
+  | 8 | | |
+  | 9 | | |
 
-   1) No of bottles capped per minute.
 
-
-   2) Size of bottle.
-    
-
-   3) Cost of machine.
-
-   
-   4) For how many hours should the machine work?
-
-
-  
    **Revised Problem definition:  Design an automatic machine which is safe and easy to handle. The volume of the machine should be as less as possible. It should cap 2  bottles per minute and the size of the bottle should be of 1/2 litre. The cost of the machine should not exceed rs.4000/-. The machine should be able to work incessantly for 8 hours.**
 
 
