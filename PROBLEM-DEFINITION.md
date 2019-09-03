@@ -27,7 +27,7 @@
 
 
 
-   **Following was the infomation obtained through basic research**
+   **Following was the information obtained through basic research**
 
    | sr no|Observation and from Lit.Survey|Requirements |
    | --|--|-- |
@@ -45,7 +45,9 @@
 
    c) It must be safe and easy to handle.
  
-    d)volume should be as less as possible
+   d) Volume should be as less as possible
+
+
   **1.2 Prioritize the identified design objectives**
 
     
