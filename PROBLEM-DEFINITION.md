@@ -74,9 +74,9 @@
   | 3 | Cost of machine. | Should not exceed rs.4000/-|
   | 4 | For how many hours should the machine work? | incessantly for 8 hrs |
   | 5 | No. of caps to be placed in the machine |  |
-  | 6 | | |
-  | 7 | | |
-  | 8 | | |
+  | 6 | No. of bottles to be placed in the machine | |
+  | 7 | Size of the cap to be used | |
+  | 8 | Voltage of the motor to be used | |
   | 9 | | |
 
 
