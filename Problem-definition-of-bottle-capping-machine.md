@@ -3,11 +3,11 @@
 
  1 Need Statement:"Bottle capping machine"
 
- 2 Designer:
+ 2 Designer: Tengam Padung, Jay laxmi, Basanagouda , Tage Mobing
 
- 3 Clients:
+ 3 Clients: sanjeev kavale
 
- 4 Users:
+ 4 Users: 
 
 
 
