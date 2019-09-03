@@ -20,10 +20,9 @@
    | 5|What is the size of machine?| small as possible | Identify objective |
    | 6|What is the size of the bottle?| 1/2 litre|Identify constraints |
    | 7|What is the volume of machine?|as less as possible|Identify objective|
-   | 8|type of the bottle it can cap?|bisleri water bottle| Identify constraints |
-   | 9|How many bottles to be capped in 1 minute?| 2 bottles per min| Identify constraints |
-   | 10|For how many hrs should the machine work? | Incessantly for 8 hrs| Identify contraints |
-   | 11| | | |
+   | 8|How many bottles to be capped in 1 minute?| 2 bottles per min| Identify constraints |
+   | 9|For how many hrs should the machine work? | Incessantly for 8 hrs| Identify contraints |
+   
 
 
 
@@ -75,7 +74,7 @@
   | 4 | For how many hours should the machine work? | incessantly for 8 hrs |
   | 5 | No. of caps to be placed in the machine |6|
   | 6 | No. of bottles to be placed in the machine |6 |
-  | 7 | Size of the cap to be used |27 mm|
+  | 7 | Size of the cap to be used |27 mm (diameter)|
   | 8 | Voltage of the motor to be used | 100 V - 220 V  |
   
 
