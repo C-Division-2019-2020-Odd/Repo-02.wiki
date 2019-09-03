@@ -11,20 +11,20 @@
 
 
 
-   | sl no|Questions such as|This question helps to designer to |
-   | --|--|-- |
-   | 1|Machine should be automatic or not?|Identify objective |
-   | 2|Machine should be portable or mounted?| Identify objective |
-   | 3|What is the budget?|Identify constraint |
-   | 4|What are the features to be excepted?| Identify functions |
-   | 5|What is the shape of machine?| Identify objective |
-   | 6|What is the size of the machine?| Identify constraints |
-   | 7|What is the volume of machine?|Identify constraints |
-   | 8|How many types of the bottle it can cap?| Identify constraints |
-   | 9|How many bottles to be capped in 1 minute?| Identify constraints |
-   | 10|Which age group should be able to use the machine? | Identify constraints|
-   | 11|For how many hrs should the machine work? | Identify contraints |
-   | 12| | |
+   | sl no|Questions such as||This question helps to designer to |
+   | --|--|--|-- |
+   | 1|Machine should be automatic or not?||Identify objective |
+   | 2|Machine should be portable or mounted?|| Identify objective |
+   | 3|What is the budget?||Identify constraint |
+   | 4|What are the features to be excepted?|| Identify functions |
+   | 5|What is the shape of machine?|| Identify objective |
+   | 6|What is the size of the machine?| |Identify constraints |
+   | 7|What is the volume of machine?||Identify constraints |
+   | 8|How many types of the bottle it can cap?|| Identify constraints |
+   | 9|How many bottles to be capped in 1 minute?|| Identify constraints |
+   | 10|Which age group should be able to use the machine? || Identify constraints|
+   | 11|For how many hrs should the machine work? || Identify contraints |
+   | 12| | | |
 
 
 
