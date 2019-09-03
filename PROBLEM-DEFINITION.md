@@ -73,7 +73,7 @@
   | 2| Size of bottle. | 1/2 litre | 
   | 3 | Cost of machine. | Should not exceed rs.4000/-|
   | 4 | For how many hours should the machine work? | incessantly for 8 hrs |
-  | 5 | | |
+  | 5 | No. of caps to be placed in the machine |  |
   | 6 | | |
   | 7 | | |
   | 8 | | |
