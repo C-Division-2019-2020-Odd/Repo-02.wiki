@@ -5,7 +5,7 @@
 
  2 Designer: Tage Mobing, Jayalaxmi, Tengam Padung, Basanagouda
 
- 3 Clients: sanjeev kavale
+ 3 Clients: Sanjeev Kavale
 
  4 Users: 
 
