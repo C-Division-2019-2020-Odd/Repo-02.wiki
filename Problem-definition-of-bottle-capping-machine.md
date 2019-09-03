@@ -13,18 +13,17 @@
 
    | sl no|Questions such as| ANSWERS |This question helps to designer to |
    | --|--|--|-- |
-   | 1|Machine should be automatic or not?||Identify objective |
-   | 2|Machine should be portable or mounted?|| Identify objective |
-   | 3|What is the budget?||Identify constraint |
+   | 1|Machine should be automatic or not?| It should be automatic|Identify objective |
+   | 2|Machine should be portable or mounted?|Mounted on a table| Identify objective |
+   | 3|What is the budget?|Budget should not exceed rs.4000/-|Identify constraint |
    | 4|What are the features to be excepted?|| Identify functions |
    | 5|What is the shape of machine?|| Identify objective |
    | 6|What is the size of the machine?| |Identify constraints |
-   | 7|What is the volume of machine?||Identify constraints |
-   | 8|How many types of the bottle it can cap?|| Identify constraints |
-   | 9|How many bottles to be capped in 1 minute?|| Identify constraints |
-   | 10|Which age group should be able to use the machine? || Identify constraints|
-   | 11|For how many hrs should the machine work? || Identify contraints |
-   | 12| | | |
+   | 7|What is the volume of machine?|33 cm x 24 cm x 32 cm|Identify constraints |
+   | 8|How many types of the bottle it can cap?| | Identify constraints |
+   | 9|How many bottles to be capped in 1 minute?| 2 bottles per min| Identify constraints |
+   | 10|For how many hrs should the machine work? | Incessantly 8 hrs| Identify contraints |
+   | 11| | | |
 
 
 
