@@ -3,7 +3,7 @@
 
  1 Need Statement:"Bottle capping machine"
 
- 2 Designer: Jayalaxmi, Tengam Padung, Basanagouda , Tage Mobing
+ 2 Designer: Tage Mobing,, Jayalaxmi, Tengam Padung, Basanagouda
 
  3 Clients: sanjeev kavale
 
