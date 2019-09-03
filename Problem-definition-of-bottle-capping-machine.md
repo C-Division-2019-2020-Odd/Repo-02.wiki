@@ -18,7 +18,7 @@
    | 3|What is the budget?|Budget should not exceed rs.4000/-|Identify constraint |
    | 4|What are the features to be excepted?|| Identify functions |
    | 5|What is the shape of machine?|| Identify objective |
-   | 6|What is the size of the machine?| |Identify constraints |
+   | 6|What is the size of the bottle?| 1/2 litre|Identify constraints |
    | 7|What is the volume of machine?|33 cm x 24 cm x 32 cm|Identify constraints |
    | 8|How many types of the bottle it can cap?| | Identify constraints |
    | 9|How many bottles to be capped in 1 minute?| 2 bottles per min| Identify constraints |
