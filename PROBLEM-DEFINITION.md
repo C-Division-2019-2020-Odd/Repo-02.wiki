@@ -16,7 +16,7 @@
    | 1|Machine should be automatic or not?| It should be automatic|Identify objective |
    | 2|Machine should be portable or mounted?|Mounted on a table| Identify objective |
    | 3|What is the budget?|Budget should not exceed rs.4000/-|Identify constraint |
-   | 4|What are the features to be excepted?|| Identify functions |
+   | 4|What are the features to be excepted?| sense the bottle and cap it. Also indicate when the process is over.| Identify functions |
    | 5|What is the size of machine?| small as possible | Identify objective |
    | 6|What is the size of the bottle?| 1/2 litre|Identify constraints |
    | 7|What is the volume of machine?|as less as possible|Identify objective|
