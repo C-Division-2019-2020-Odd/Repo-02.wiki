@@ -77,10 +77,9 @@
   | 6 | No. of bottles to be placed in the machine |6 |
   | 7 | Size of the cap to be used |27 mm|
   | 8 | Voltage of the motor to be used | 100 V - 220 V  |
-  | 9 | | |
+  
 
-
-   **Revised Problem definition:  Design an automatic machine which is safe and easy to handle. The volume of the machine should be as less as possible. It should cap 2  bottles per minute and the size of the bottle should be of 1/2 litre. The cost of the machine should not exceed rs.4000/-. The machine should be able to work incessantly for 8 hours.**
+**Revised Problem definition:  Design an automatic machine which is safe and easy to handle. The volume of the machine should be as less as possible. It should cap 2  bottles per minute and the size of the bottle should be of 1/2 litre. The cost of the machine should not exceed rs.4000/-. The machine should be able to work incessantly for 8 hours. 6 caps and bobttles should be placed in the machine at a time. The voltage of the motor used should be of the range 100 Vm - 220 V.**
 
 
 
@@ -95,7 +94,7 @@
  3)Indicate when the capping is over.
 
 
-**Revised problem definition: Design an automatic machine which is safe and easy to handle.The volume of the machine should be as less as possible. It should cap 2 bottles per minute and the size of the bottle should be 1/2 litre. The cost of the should not exceed rs.4000/-. It should work incessantly for 8 hrs. Machine should be able to sense the bottle when placed under the machine and the cap should be placed automatically. Lastly, it should indicate when the capping process is over.**
+**Revised problem definition: Design an automatic machine which is safe and easy to handle.The volume of the machine should be as less as possible. It should cap 2 bottles per minute and the size of the bottle should be 1/2 litre. The cost of the should not exceed rs.4000/-. It should work incessantly for 8 hrs. 6 caps and bottles should be placed in the machine at a time and the voltage of the motor to be used should be 100 V - 220 v. Machine should be able to sense the bottle when placed under the machine and the cap should be placed automatically. Lastly, it should indicate when the capping process is over.**
 
 
 
