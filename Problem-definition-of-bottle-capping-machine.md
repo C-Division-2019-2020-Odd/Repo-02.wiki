@@ -16,7 +16,7 @@
    | 1|Machine should be automatic or not?|Identify objective |
    | 2|Machine should be portable or mounted?| Identify objective |
    | 3|What is the budget?|Identify constraint |
-   | 4|What are the features to be excepted?| |
+   | 4|What are the features to be excepted?| Identify functions |
    | 5|What is the shape of machine?| Identify objective |
    | 6|What is the size of the machine?| Identify constraints |
    | 7|What is the volume of machine?|Identify constraints |
