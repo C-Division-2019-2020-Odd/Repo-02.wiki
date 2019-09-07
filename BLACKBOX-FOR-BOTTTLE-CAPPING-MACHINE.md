@@ -6,7 +6,7 @@
 | --|-- |
 | 1 | Bottle caps |
 | 2 | Bottles|
-| 3 |  |
+| 3 | Arduino program commands  |
 | 4 | |
 | 5 | |
 
@@ -19,3 +19,14 @@
 | 2 | |
 | 3 | |
 | 4 | |
+
+
+# **FUNCTIONAL DECOMPOSITION**
+
+| Sl. no. | FUNCTIONS DONE BY MACHINE |
+| --|-- |
+| 1 | Storing caps |
+| 2 | Capping two bottles per min. |
+| 3 | Indicate after the bottle is capped. |
+| 4 | |
+| 5 | 
