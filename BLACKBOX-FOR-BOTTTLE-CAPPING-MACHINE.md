@@ -4,9 +4,9 @@
 
 | Sl. no. | INPUTS |
 | --|-- |
-| 1 | |
-| 2 | |
-| 3 | |
+| 1 | Bottle caps |
+| 2 | Bottles|
+| 3 |  |
 | 4 | |
 | 5 | |
 
@@ -15,7 +15,7 @@
 
 | Sl. no. | OUTPUTS |
 | --|-- |
-| 1 | |
+| 1 | Capped bottles |
 | 2 | |
 | 3 | |
 | 4 | |
