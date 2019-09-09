@@ -31,7 +31,7 @@
 | 4 | |
 | 5 | 
   
-**USERS ACTION AND MACHINE BEHAVIOUR TABLE**
+ # **USERS ACTION AND MACHINE BEHAVIOUR TABLE**
 
 |sr.no| User action|Machine action|
 | --|--|-- |
