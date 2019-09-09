@@ -30,3 +30,18 @@
 | 3 | Indicate after the bottle is capped. |
 | 4 | |
 | 5 | 
+  
+
+
+|sr.no| User action|Machine action|
+| --|--|-- |
+| |Start the machine|Sense the bottle |
+| |Put the bottle|Check the cap availability |
+| | |Sense the bottle capping section |
+| | |Put the cap on bottle |
+| | |Press the cap and pit it |
+| | |Pass the bottle to end point  of  machine |
+| | |Then indicates the bottle capping is done |
+| | |Sense the damaged bottles |
+| | |Dispances the bottle |
+| |collect the bottle| |
