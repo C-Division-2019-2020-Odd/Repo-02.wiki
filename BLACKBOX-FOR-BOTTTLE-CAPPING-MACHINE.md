@@ -35,13 +35,13 @@
 
 |sr.no| User action|Machine action|
 | --|--|-- |
-| |Start the machine|Sense the bottle |
-| |Put the bottle|Check the cap availability |
-| | |Sense the bottle capping section |
-| | |Put the cap on bottle |
-| | |Press the cap and pit it |
-| | |Pass the bottle to end point  of  machine |
-| | |Then indicates the bottle capping is done |
-| | |Sense the damaged bottles |
-| | |Dispances the bottle |
-| |collect the bottle| |
+| 1|Start the machine|Sense the bottle |
+| 2|Put the bottle|Check the cap availability |
+| 3| |Sense the bottle capping section |
+| 4| |Put the cap on bottle |
+| 5| |Press the cap and pit it |
+| 6| |Pass the bottle to end point  of  machine |
+| 7| |Then indicates the bottle capping is done |
+| 8| |Sense the damaged bottles |
+| 9| |Dispances the bottle |
+| 10|collect the bottle| |
