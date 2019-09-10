@@ -67,3 +67,7 @@ https://www.indiamart.com/proddetail/pet-bottle-capping-machine-14468037397.html
 
 
 ### **STAINLESS STEEL BOTTLE CAPPING MACHINE**
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/STAINLESSS%20BCM.jpg)
+
+https://www.indiamart.com/proddetail/bottle-capping-machine-19137028997.html
