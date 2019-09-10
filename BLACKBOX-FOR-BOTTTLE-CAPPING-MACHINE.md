@@ -7,7 +7,7 @@
 | 1 | Bottle caps |
 | 2 | Bottles|
 | 3 | Arduino program commands  |
-| 4 | |
+| 4 | electricity |
 | 5 | |
 
 
@@ -28,8 +28,8 @@
 | 1 | Storing caps |
 | 2 | Capping two bottles per min. |
 | 3 | Indicate after the bottle is capped. |
-| 4 | |
-| 5 | 
+| 4 | moving the capped bottle |
+| 5 | placing the new uncapped bottle| 
   
  # **USERS ACTION AND MACHINE BEHAVIOUR TABLE**
 
