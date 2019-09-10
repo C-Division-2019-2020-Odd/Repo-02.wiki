@@ -1,4 +1,4 @@
-# **INPUTS**
+  # **INPUTS**
 
 **Inputs for bottle capping machine can be of three forms: ENERGY, MATERIAL and DATA.**
 
@@ -45,3 +45,7 @@
 | 8| |Sense the damaged bottles |
 | 9| |Dispances the bottle |
 | 10|collect the bottle| |
+
+
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bcm.jpg)
