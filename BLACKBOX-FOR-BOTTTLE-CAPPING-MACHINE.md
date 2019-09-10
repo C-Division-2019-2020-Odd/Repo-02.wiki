@@ -48,11 +48,22 @@
 
 
 
+
+# **CONCEPTS OF BOTTLE CAPPING MACHINE**
+
+
+
+### **SAP PET BOTTLE CAPPING MACHINE**
+
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bcm.jpg)
 
-
-![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bcm3.jpg)
-
+https://www.indiamart.com/proddetail/pet-bottle-capping-machine-14468037397.html
 
 
-![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bcm4.jpg)
+
+### **LINEAR BOTTLE CAPPING MACHINE**
+
+
+
+
+### **STAINLESS STEEL BOTTLE CAPPING MACHINE**
