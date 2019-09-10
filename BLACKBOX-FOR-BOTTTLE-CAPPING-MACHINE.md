@@ -63,6 +63,9 @@ https://www.indiamart.com/proddetail/pet-bottle-capping-machine-14468037397.html
 
 ### **LINEAR BOTTLE CAPPING MACHINE**
 
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/LINEAR%20BCM.jpg)
+
+https://www.indiamart.com/proddetail/linear-bottle-capping-machine-4079147873.html
 
 
 
