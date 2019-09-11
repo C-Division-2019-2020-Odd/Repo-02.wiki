@@ -6,9 +6,8 @@
 | --|-- |
 | 1 | Bottle caps |
 | 2 | Bottles|
-| 3 | Arduino program commands  |
-| 4 | electricity |
-| 5 | |
+| 3 | Data |
+| 4 |  |
 
 
 # **OUTPUTS**
@@ -16,7 +15,7 @@
 | Sl. no. | OUTPUTS |
 | --|-- |
 | 1 | Capped bottles |
-| 2 | |
+| 2 | Indication of process completion|
 | 3 | |
 | 4 | |
 
@@ -25,26 +24,24 @@
 
 | Sl. no. | FUNCTIONS DONE BY MACHINE |
 | --|-- |
-| 1 | Storing caps |
-| 2 | Capping two bottles per min. |
-| 3 | Indicate after the bottle is capped. |
-| 4 | moving the capped bottle |
-| 5 | placing the new uncapped bottle| 
+| 1 | Sense the bottle |
+| 2 | Hold the bottle |
+| 3 | Store caps |
+| 4 | Place one cap at a time|
+| 5 | Do capping| 
+| 6 | Lift the bottle up while capping |
+| 7 | move the capped bottle aside |
+| 8 | give indication after completion of process |
+| 9 | |
   
  # **USERS ACTION AND MACHINE BEHAVIOUR TABLE**
 
 |sr.no| User action|Machine action|
 | --|--|-- |
 | 1|Start the machine|Sense the bottle |
-| 2|Put the bottle|Check the cap availability |
-| 3| |Sense the bottle capping section |
-| 4| |Put the cap on bottle |
-| 5| |Press the cap and pit it |
-| 6| |Pass the bottle to end point  of  machine |
-| 7| |Then indicates the bottle capping is done |
-| 8| |Sense the damaged bottles |
-| 9| |Dispances the bottle |
-| 10|collect the bottle| |
+| 2|Put the bottle|Place the cap on the bottle |
+| 3| |Do the capping process |
+| 4| Take the bottle after capping is done |move the capped bottle aside and indicate the completion |
 
 
 
