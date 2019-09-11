@@ -32,7 +32,7 @@
 | 6 | Lift the bottle up while capping |
 | 7 | move the capped bottle aside |
 | 8 | give indication after completion of process |
-| 9 | |
+| 9 | move caps to the capping section|
   
  # **USERS ACTION AND MACHINE BEHAVIOUR TABLE**
 
