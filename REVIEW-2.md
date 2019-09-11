@@ -48,6 +48,12 @@
 
 
 
+**BLACKBOX FOR BOTTLE CAPPING MACHINE**
+
+
+https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/BLACKBOX%20for%20Bottle%20Capping%20Machine.pptx
+
+
 
 # **CONCEPTS OF BOTTLE CAPPING MACHINE**
 
