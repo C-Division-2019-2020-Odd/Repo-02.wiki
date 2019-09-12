@@ -38,10 +38,13 @@
 
 |sr.no| User action|Machine action|
 | --|--|-- |
-| 1|Start the machine|Sense the bottle |
-| 2|Put the bottle|Place the cap on the bottle |
-| 3| |Do the capping process |
-| 4| Take the bottle after capping is done |move the capped bottle aside and indicate the completion |
+| 1|Start the machine|Machine starts |
+| 2|Put the bottle|sense the bottle |
+| 3| |put the cap on the bottle |
+| 4| |Complete the capping process|
+| 5| |Indicate that the capping is done|
+| 6| | move the capped bottle aside|
+| 7| collect the capped bottle| |
 
 
 
@@ -51,28 +54,10 @@
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/BLACKBOX%20for%20Bottle%20Capping%20Machine.jpg)
 
 
-# **CONCEPTS OF BOTTLE CAPPING MACHINE**
 
 
 
-### **SAP PET BOTTLE CAPPING MACHINE**
-
-![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bcm.jpg)
-
-https://www.indiamart.com/proddetail/pet-bottle-capping-machine-14468037397.html
+## **GLASS BOX **
 
 
 
-### **LINEAR BOTTLE CAPPING MACHINE**
-
-![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/LINEAR%20BCM.jpg)
-
-https://www.indiamart.com/proddetail/linear-bottle-capping-machine-4079147873.html
-
-
-
-### **STAINLESS STEEL BOTTLE CAPPING MACHINE**
-
-![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/STAINLESSS%20BCM.jpg)
-
-https://www.indiamart.com/proddetail/bottle-capping-machine-19137028997.html
