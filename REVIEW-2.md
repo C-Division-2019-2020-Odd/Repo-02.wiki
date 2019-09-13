@@ -47,10 +47,6 @@
 | 7| collect the capped bottle| |
 
 
-
-**BLACKBOX FOR BOTTLE CAPPING MACHINE**
-
-
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/BLACKBOX%20for%20Bottle%20Capping%20Machine.jpg)
 
 
