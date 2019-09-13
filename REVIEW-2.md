@@ -7,7 +7,7 @@
 | 1 | Bottle caps |
 | 2 | Bottles|
 | 3 | Data |
-| 4 |  |
+
 
 
 # **OUTPUTS**
@@ -16,8 +16,7 @@
 | --|-- |
 | 1 | Capped bottles |
 | 2 | Indication of process completion|
-| 3 | |
-| 4 | |
+
 
 
 # **FUNCTIONAL DECOMPOSITION**
@@ -62,3 +61,10 @@
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/newglass%20box.jpg)
 
+
+
+
+
+
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/morphological%20chart.jpg)
