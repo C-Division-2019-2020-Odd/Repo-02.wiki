@@ -33,20 +33,20 @@
 | 8 | give indication after completion of process |
 | 9 | move caps to the capping section|
   
- # **USERS ACTION AND MACHINE BEHAVIOUR TABLE**
+ # **USERS ACTION AND MACHINE BEHAVIOR TABLE**
 
 |sr.no| User action|Machine action|
 | --|--|-- |
 | 1|Start the machine|Machine starts |
 | 2|Put the bottle|sense the bottle |
-| 3| |put the cap on the bottle |
-| 4| |Complete the capping process|
-| 5| |Indicate that the capping is done|
-| 6| | move the capped bottle aside|
-| 7| collect the capped bottle| |
+| 3| | hold the bottle|
+| 4| | lift the bottle|
+| 5| |put the cap on the bottle |
+| 6| |Complete the capping process|
+| 7| |Indicate that the capping is done|
+| 8| | move the capped bottle aside|
+| 9| collect the capped bottle| |
 
-
-![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/BLACKBOX%20for%20Bottle%20Capping%20Machine.jpg)
 
 
 
