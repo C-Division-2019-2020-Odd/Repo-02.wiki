@@ -6,7 +6,7 @@
 | --|-- |
 | 1 | Bottle caps |
 | 2 | Bottles|
-| 3 | Data |
+| 3 | Sensing the bottle |
 
 
 
