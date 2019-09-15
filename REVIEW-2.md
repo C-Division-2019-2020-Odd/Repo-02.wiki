@@ -73,3 +73,11 @@
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/Slide1.JPG)
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/Slide2.JPG)
+
+
+
+# **CONCEPTS**
+
+### **CONCEPT 1**
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/concept%201.jpg)
