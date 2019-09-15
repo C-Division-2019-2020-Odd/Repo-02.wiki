@@ -31,9 +31,7 @@
 | 9| Collect the capped bottle |
 
 
-
-
-![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/function%20tree.jpg)> 
+ 
 
 
 
