@@ -23,7 +23,7 @@
 |sr.no| User action|Machine action|
 | --|--|-- |
 | 1|Start the machine|Machine starts |
-| 2|Put the bottle|sense the bottle |
+| 2|Put the bottle|Sense the bottle |
 | 3| | Hold the bottle|
 | 4| | Lift the bottle|
 | 5| |Put the cap on the bottle |
