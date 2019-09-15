@@ -18,6 +18,10 @@
 | 8 | Give indication after completion of process |
 | 9 | Move caps to the capping section|
   
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/function%20tree%20final.jpg)
+
+
  # **USERS ACTION AND MACHINE BEHAVIOR TABLE**
 
 |sr.no| User action|Machine action|
