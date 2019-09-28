@@ -35,38 +35,38 @@
 
 |DESIGN 1|OBJECTIVES| SCORE| JUSTIFICATION|
 |--|--|--|--|
-||Safety |++||
+||Safety |++|parts used in design 1 is very much simple than design 3 which decrease the chances of accidents|
 ||Easy of use|++||
-||Automatic|0||
-||Volume|+||
-||Cost|+||
+||Automatic|0|design 2 is automatic too|
+||Volume|+|it has lower volume than design 2|
+||Cost|+|use of simple parts than design 2|
 
 
 |DESIGN 2|OBJECTIVES|SCORE| JUSTIFICATION|
 |--|--|--|--|
-||Safety|0||
-||Easy of use|0||
-||Automatic|0||
-||Volume|0||
-||Cost|0||
+||Safety|0|DATUM|
+||Easy of use|0|DATUM|
+||Automatic|0|DATUM|
+||Volume|0|DATUM|
+||Cost|0|DATUM|
 
 
 |DESIGN 3|OBJECTIVES |SCORE| JUSTIFICATION|
 |--|--|--|--|
-||Safety|-||
-||Easy of use|+||
-||Automatic|0||
-||Volume|+||
-||Cost|0||
+||Safety|-|more complex than design 2|
+||Easy of use|+|the machine mechanism is less complex than design2.   |
+||Automatic|0|design 2 is automatic too|
+||Volume|+|less volume than design 2 |
+||Cost|0|most of the parts used will be same as of design 2 |
 
 
 |DESIGN 4|OBJECTIVES|SCORE| JUSTIFICATION|
 |--|--|--|--|
-||Safety|+||
-||Easy of use|++||
-||Automatic|0||
-||Volume|++||
-||Cost|+||
+||Safety|+|simple than design 2 and easy to use|
+||Easy of use|++|machine mechanism is simple than design 3|
+||Automatic|0| desgin 2 is automatic too |
+||Volume|++|less volume|
+||Cost|+| less no. of parts will be used than that of design 2|
 
 **SELECTION OF THE FINAL DESIGN**
 
