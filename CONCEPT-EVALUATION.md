@@ -24,34 +24,34 @@
 |--|--|--|--|--|
 |Safety| ++ | DATUM|- |+ |
 |Easy of use|++ |DATUM |+ | ++|
-|automatic|0 |DATUM |0 |0 |
-|Vo;ume| +|DATUM |+ |++ |
+|Automatic|0 |DATUM |0 |0 |
+|Volume| +|DATUM |+ |++ |
 |Cost|+ |DATUM |0 |+ |
 |+Score|41 |0 |10 |35 |
 |-Score|0 |0 |9 |0 |
 |Total|41 |0 |1 |35 |
 
-**JUSTICATION**
+**JUSTIFICATION**
 
 |DESIGN 1|OBJECTIVES| SCORE| JUSTIFICATION|
 |--|--|--|--|
 ||Safety |++||
 ||Easy of use|++||
-||automatic|0||
-||volume|+||
-||cost|+||
+||Automatic|0||
+||Volume|+||
+||Cost|+||
 
 
-|DESIGN 2|OBJECTIVES|SCORE| JUSTIFATION|
+|DESIGN 2|OBJECTIVES|SCORE| JUSTIFICATION|
 |--|--|--|--|
 ||Safety|0||
 ||Easy of use|0||
-||automatic|0||
-||volume|0||
-||cost|0||
+||Automatic|0||
+||Volume|0||
+||Cost|0||
 
 
-|DESIGN 3|OBJECTIVES |SCORE| JUSTIFACTION|
+|DESIGN 3|OBJECTIVES |SCORE| JUSTIFICATION|
 |--|--|--|--|
 ||Safety|-||
 ||Easy of use|+||
@@ -60,7 +60,7 @@
 ||Cost|0||
 
 
-|DESIGN 4|OBJECTIVES|SCORE| JUSTIFACTION|
+|DESIGN 4|OBJECTIVES|SCORE| JUSTIFICATION|
 |--|--|--|--|
 ||Safety|+||
 ||Easy of use|++||
