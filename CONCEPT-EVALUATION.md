@@ -35,36 +35,36 @@
 
 |DESIGN 1|OBJECTIVES| SCORE| JUSTIFICATION|
 |--|--|--|--|
-||Safety |||
-||Easy of use|||
-||automatic|||
-||volume|||
-||cost|||
+||Safety |++||
+||Easy of use|++||
+||automatic|0||
+||volume|+||
+||cost|+||
 
 
 |DESIGN 2|OBJECTIVES|SCORE| JUSTIFATION|
 |--|--|--|--|
-||Safety|||
-||Easy of use|||
-||automatic|||
-||volume|||
-||cost|||
+||Safety|0||
+||Easy of use|0||
+||automatic|0||
+||volume|0||
+||cost|0||
 
 
 |DESIGN 3|OBJECTIVES |SCORE| JUSTIFACTION|
 |--|--|--|--|
-||Safety|||
-||Easy of use|||
-||Automatic|||
-||Volume|||
-||Cost|||
+||Safety|-||
+||Easy of use|+||
+||Automatic|0||
+||Volume|+||
+||Cost|0||
 
 
 |DESIGN 4|OBJECTIVES|SCORE| JUSTIFACTION|
 |--|--|--|--|
-||Safety|||
-||Easy of use|||
-||Automatic|||
-||Volume|||
-||Cost|||
+||Safety|+||
+||Easy of use|++||
+||Automatic|0||
+||Volume|++||
+||Cost|+||
 
