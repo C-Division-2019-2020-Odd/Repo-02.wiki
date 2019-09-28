@@ -68,3 +68,7 @@
 ||Volume|++||
 ||Cost|+||
 
+**SELECTION OF THE FINAL DESIGN**
+Based on the above evaluation, we come to conclude that design 1 is the one which satisfies the stated ojectives 
+ more significantly than any other designs.
+Hence, the selected design  is DESIGN 3. 
