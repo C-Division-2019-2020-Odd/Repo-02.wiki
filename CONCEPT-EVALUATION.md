@@ -16,3 +16,18 @@
 |automatic|5|
 |volume|3|
 |cost|6|
+
+
+**PUGH CHART**
+
+|OBJECTIVES| DESIGN 1| DESIGN 2 | DESIGN 3| DESIGN 4|
+|--|--|--|--|--|
+|Safety| | | | |
+|Easy of use| | | | 
+|automatic| | | | |
+|Vo;ume| | | | |
+|Cost| | | | | |
+|+Score| | | | |
+|-Score| | | | |
+|Total| | | | |
+
