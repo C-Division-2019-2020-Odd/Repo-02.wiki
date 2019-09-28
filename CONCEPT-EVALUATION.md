@@ -38,7 +38,7 @@
 ||Safety |++|parts used in design 1 is very much simple than design 3 which decrease the chances of accidents|
 ||Easy of use|++||
 ||Automatic|0|design 2 is automatic too|
-||Volume|+|it has lower volume than design 2|
+||Volume|+|it has less volume than design 2|
 ||Cost|+|use of simple parts than design 2|
 
 
