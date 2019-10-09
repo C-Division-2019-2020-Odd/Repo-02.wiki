@@ -1,4 +1,5 @@
-**# CLUSTERING OF FUNCTIONAL TREE**
+**CLUSTERING OF FUNCTIONAL TREE**
+
 | SENSING UNIT | CAPPING UNIT | BOTTLE MOVING UNIT |
 | --|--|-- |
 | Sense the bottle| Move cap to capping system | Hold the bottle |
