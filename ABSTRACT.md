@@ -22,6 +22,21 @@
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/flow5.jpg)
 
 # BOM (BILL OF MATERIAL) OF THE SYSTEM
+| COMPONENTS | QUANTITY | PRICE |
+|--|--|--|
+| IR Sensor | 2 | Rs. 140 each |
+| DC motor | 2 | Rs. 250 each |
+| Relay module | 2 | Rs. 120 each |
+| Bread board | 1 | Rs. 120 |
+| Rubber tube | 1 | Rs. 40 |
+| Bandage | 1 | Rs. 300 |
+| Motor adapter | 2 | |
+| Acrylic sheet | | |
+| L- clamps | | |
+| Thread rod | | |
+| | | |
+| | | |
+
 
 # ATTACHMENTS OF ALL THE 3D PART MODEL AND ASSEMBLY
 https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/3D%20models.zip
