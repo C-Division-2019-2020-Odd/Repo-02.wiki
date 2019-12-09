@@ -10,6 +10,8 @@
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/capping%20system%20circuit.jpg)
 ## BOTTLE MOVING UNIT CIRCUIT
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bottle%20mov%20cir.jpg)
+## WHOLE SYSTEM CIRCUIT
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/whole%20sys%20cir.jpg)
 
 # FLOWCHART
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/flow1.jpg)
