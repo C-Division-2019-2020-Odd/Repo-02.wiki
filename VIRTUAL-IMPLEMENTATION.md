@@ -31,8 +31,7 @@
 | Rubber tube | 1 | Rs. 40 |
 | Bandage | 1 | Rs. 300 |
 | Motor adapter | 2 | Rs. 150 each |
-| Jumper wire | | Rs. 80|
-|  | | |
+| Jumper wire | 25 | Rs. 80 (total)|
 
 
 # ATTACHMENTS OF ALL THE 3D PART MODEL AND ASSEMBLY
