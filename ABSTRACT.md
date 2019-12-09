@@ -8,7 +8,7 @@
 # CIRCUIT DIAGRAM OF EACH SUBSYSTEM
 
 # FLOWCHART
-https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/flow1.jpg
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/flow1.jpg)
 
 
 # BOM (BILL OF MATERIAL) OF THE SYSTEM
