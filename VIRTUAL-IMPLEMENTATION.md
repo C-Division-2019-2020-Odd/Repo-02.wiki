@@ -30,12 +30,9 @@
 | Bread board | 1 | Rs. 120 |
 | Rubber tube | 1 | Rs. 40 |
 | Bandage | 1 | Rs. 300 |
-| Motor adapter | 2 | |
-| Acrylic sheet | | |
-| L- clamps | | |
-| Thread rod | | |
-| | | |
-| | | |
+| Motor adapter | 2 | Rs. 150 each |
+| Jumper wire | | Rs. 80|
+|  | | |
 
 
 # ATTACHMENTS OF ALL THE 3D PART MODEL AND ASSEMBLY
