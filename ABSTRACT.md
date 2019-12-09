@@ -6,6 +6,8 @@
 ## ASSEMBLY OF THE ENTIRE SYSTEM
 
 # CIRCUIT DIAGRAM OF EACH SUBSYSTEM
+## CAPPING UNIT CIRCUIT
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/capping%20system%20circuit.jpg)
 
 # FLOWCHART
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/flow1.jpg)
