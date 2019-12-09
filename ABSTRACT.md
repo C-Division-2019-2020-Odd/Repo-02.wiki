@@ -18,4 +18,3 @@
 
 # ATTACHMENTS OF ALL THE 3D PART MODEL AND ASSEMBLY
 https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/3D%20models.zip
-![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/3D%20models.zip)
