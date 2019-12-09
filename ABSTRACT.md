@@ -4,6 +4,7 @@
 ## THE BOTTLE MOVING SYSTEM
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bottle%20moving%20system.jpg)
 ## ASSEMBLY OF THE ENTIRE SYSTEM
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/WHOLE%20SYSTEM.jpg)
 
 # CIRCUIT DIAGRAM OF EACH SUBSYSTEM
 ## CAPPING UNIT CIRCUIT
