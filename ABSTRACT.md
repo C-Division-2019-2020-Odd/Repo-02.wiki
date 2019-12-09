@@ -1,6 +1,6 @@
 # IMAGE OF 3D MODELLING OF EACH SYSTEM
 ## THE CAPPING SYSTEM
-
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/capping%20system.jpg)
 ## THE BOTTLE MOVING SYSTEM
 
 ## ASSEMBLY OF THE ENTIRE SYSTEM
