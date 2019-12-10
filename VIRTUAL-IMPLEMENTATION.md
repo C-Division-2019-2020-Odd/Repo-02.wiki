@@ -22,7 +22,7 @@ Here we totally used two ir sensors,two relay modules,two dc motors,and two adap
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/flow3.jpg)
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/flow4.jpg)
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/flow5.jpg)
-
+![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/flow6.jpg)
 # BOM (BILL OF MATERIAL) OF THE SYSTEM
 | COMPONENTS | QUANTITY | PRICE |
 |--|--|--|
