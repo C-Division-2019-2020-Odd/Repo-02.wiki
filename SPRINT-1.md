@@ -1,6 +1,8 @@
 # Bottle capping unit
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/capping%20system.jpg)
 
+It consists of only one dc motor of 60 rpm.it has one metallic thread rod to move motor up and down.and for this we have used two acrylic sheets of 4mm.we also used one relay module to control dc motor.there is one chuck to cap the bottle.
+
 | MATERIALS | USED FOR |
 |--|--|
 |acrylic sheet| base and the middle plane|
