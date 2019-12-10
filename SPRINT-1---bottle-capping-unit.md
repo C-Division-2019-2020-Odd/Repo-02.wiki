@@ -5,7 +5,10 @@
 |--|--|
 |acrylic sheet| base and the middle plane|
 |nut | nut and bolt mechanism |
-| 
+| thread rod | in place of bolt in nut and bolt mechanism|
+| DC motor | up and down movement of chuck |
+| chuck | capping |
+ 
 
 
 ### PROGRAM
