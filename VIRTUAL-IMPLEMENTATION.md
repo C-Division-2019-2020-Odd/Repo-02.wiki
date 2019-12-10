@@ -1,7 +1,8 @@
 # IMAGE OF 3D MODELLING OF EACH SYSTEM
 ## THE CAPPING SYSTEM
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/capping%20system.jpg)
- it consists of only one dc motor of 60 rpm.it has one metallic thread rod to move motor up and down.and for this we have used two acrylic sheets of 4mm.we also used one relay module to control dc motor.there is one chuck to cap the bottle.
+
+ It consists of only one dc motor of 60 rpm.it has one metallic thread rod to move motor up and down.and for this we have used two acrylic sheets of 4mm.we also used one relay module to control dc motor.there is one chuck to cap the bottle.
 ## THE BOTTLE MOVING SYSTEM
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/bottle%20moving%20system.jpg)
 For this system we have another dc motor of 60 rpm .we have used cloth for conveyor belt.there is another relay nmdule to control motor.here we have used two IR sensors one to sense bottle at capping section and to stop bottle to indicate capping is done.we also used acrylic sheet of 3mm thickness for conveyor belt.   
