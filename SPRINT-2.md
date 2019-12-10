@@ -12,4 +12,21 @@
 | DC motor | run conveyor belt|
 
 
+### PROGRAM
+digitalWrite(3,LOW);  
+  digitalWrite(4,HIGH); 
+digitalWrite(5,HIGH);
+digitalWrite(6,HIGH);
+digitalWrite(3,LOW);  
+  digitalWrite(4,HIGH); 
+if(digitalRead(9)==0)
+{Serial.println(digitalRead(9));
+  digitalWrite(3,HIGH);
+  digitalWrite(4,HIGH);
+}
+if(digitalRead(9)==1)
+{
+  digitalWrite(3,LOW);
+  digitalWrite(4,HIGH);
+}
 
