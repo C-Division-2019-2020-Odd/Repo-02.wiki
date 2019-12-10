@@ -1,7 +1,25 @@
-**Bottle capping unit**
+# Bottle capping unit
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-02/blob/master/capping%20system.jpg)
 
 | MATERIALS | USED FOR |
 |--|--|
 |acrylic sheet| base and the middle plane|
-|nut | nut an d
+|nut | nut and bolt mechanism |
+| 
+
+
+### PROGRAM
+if(digitalRead(8)==0)
+   {
+    Serial.println(digitalRead(8));
+    digitalWrite(3,HIGH);
+    digitalWrite(4,HIGH);
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    delay(4000);
+   digitalWrite(5,HIGH);
+    digitalWrite(6,LOW);
+    delay(2000);
+}
+digitalWrite(5,HIGH);
+digitalWrite(6,HIGH);
